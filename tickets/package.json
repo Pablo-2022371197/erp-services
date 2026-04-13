@@ -1,0 +1,17 @@
+{
+    "name": "tickets-service",
+    "version": "1.0.0",
+    "description": "Microservicio de tickets en Fastify",
+    "main": "src/index.js",
+    "scripts": {
+        "dev": "node src/index.js",
+        "start": "node src/index.js"
+    },
+    "dependencies": {
+        "@fastify/cookie": "^9.4.0",
+        "dotenv": "^16.4.5",
+        "fastify": "^4.28.1",
+        "jsonwebtoken": "^9.0.2",
+        "pg": "^8.13.1"
+    }
+}

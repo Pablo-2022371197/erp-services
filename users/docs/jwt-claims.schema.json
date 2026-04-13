@@ -1,0 +1,62 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "title": "JWTClaims",
+    "type": "object",
+    "required": [
+        "tokenType",
+        "userId",
+        "email",
+        "role",
+        "permissionCodes",
+        "iss",
+        "sub",
+        "iat",
+        "exp",
+        "jti"
+    ],
+    "properties": {
+        "tokenType": {
+            "type": "string",
+            "enum": [
+                "access",
+                "refresh"
+            ]
+        },
+        "userId": {
+            "type": "string",
+            "minLength": 1
+        },
+        "email": {
+            "type": "string",
+            "format": "email"
+        },
+        "role": {
+            "type": "string",
+            "minLength": 1
+        },
+        "permissionCodes": {
+            "type": "array",
+            "items": {
+                "type": "string",
+                "minLength": 1
+            }
+        },
+        "iss": {
+            "type": "string"
+        },
+        "sub": {
+            "type": "string"
+        },
+        "iat": {
+            "type": "integer"
+        },
+        "exp": {
+            "type": "integer"
+        },
+        "jti": {
+            "type": "string",
+            "minLength": 1
+        }
+    },
+    "additionalProperties": true
+}

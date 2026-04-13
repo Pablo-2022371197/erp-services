@@ -1,0 +1,43 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "title": "RegisterResponse",
+    "type": "object",
+    "required": [
+        "statusCode",
+        "intOpCode",
+        "data"
+    ],
+    "properties": {
+        "statusCode": {
+            "type": "integer",
+            "const": 201
+        },
+        "intOpCode": {
+            "type": "integer",
+            "const": 0
+        },
+        "data": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+                "type": "object",
+                "required": [
+                    "userId",
+                    "message"
+                ],
+                "properties": {
+                    "userId": {
+                        "type": "string",
+                        "format": "uuid"
+                    },
+                    "message": {
+                        "type": "string",
+                        "const": "Usuario registrado correctamente"
+                    }
+                },
+                "additionalProperties": false
+            }
+        }
+    },
+    "additionalProperties": false
+}
